@@ -79,3 +79,13 @@ DerivedDataCache/*
 .gemini/*
 .vscode/*
 .mcp.json
+
+# Stylised Dungeon Pack assets
+/Content/Stylised_Dungeon_Pack/Levels/
+/Content/Stylised_Dungeon_Pack/Materials/
+/Content/Stylised_Dungeon_Pack/Meshes/
+/Content/Stylised_Dungeon_Pack/Textures/
+
+# Unreal external level content
+/Content/__ExternalActors__/
+/Content/__ExternalObjects__/
