@@ -90,3 +90,6 @@ DerivedDataCache/*
 # Unreal external level content
 /Content/__ExternalActors__/
 /Content/__ExternalObjects__/
+
+/Saved/*
+/Windows/*
