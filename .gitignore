@@ -88,7 +88,16 @@ DerivedDataCache/*
 /Content/Free_Magic/Demo/
 
 # Unreal external level content
-/Content/__ExternalActors__/
+/Content/__ExternalActors__/**
+# Keep the gameplay map's lighting and ambient sound in a fresh checkout.
+!/Content/__ExternalActors__/TopDown/
+!/Content/__ExternalActors__/TopDown/Lvl_TopDown/
+!/Content/__ExternalActors__/TopDown/Lvl_TopDown/5/
+!/Content/__ExternalActors__/TopDown/Lvl_TopDown/5/0M/
+!/Content/__ExternalActors__/TopDown/Lvl_TopDown/5/0M/7QICFK4R69EF2SDZWVH2Y3.uasset
+!/Content/__ExternalActors__/TopDown/Lvl_TopDown/A/
+!/Content/__ExternalActors__/TopDown/Lvl_TopDown/A/VT/
+!/Content/__ExternalActors__/TopDown/Lvl_TopDown/A/VT/7EWHRTHJ25UVFHS07UBVOI.uasset
 /Content/__ExternalObjects__/
 
 /Saved/*
