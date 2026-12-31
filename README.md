@@ -7,7 +7,7 @@ Akční hra pro jednoho hráče s pohledem shora. V ruinách pevnosti čelíš d
 ## Spuštění projektu
 
 1. Použij Unreal Engine 5.8 pro Windows. Projekt používá Blueprinty a vestavěné pluginy uvedené ve `WimbyWombo.uproject`.
-2. Stáhni [větev MrA/ambience](https://github.com/Hiikimy/THP_Game/tree/MrA/ambience) přes **Code → Download ZIP** a rozbal ji. Případně použij `git clone --depth 1 --branch MrA/ambience https://github.com/Hiikimy/THP_Game.git`. Prostředí používá vlastní sadu modelů CourtyardKit. Další soubory z Fab kvůli nim stahovat nemusíš.
+2. Stáhni [větev MrA/main](https://github.com/Hiikimy/THP_Game/tree/MrA/main) přes **Code → Download ZIP** a rozbal ji. Případně použij `git clone --depth 1 --branch MrA/main https://github.com/Hiikimy/THP_Game.git`. Prostředí používá vlastní sadu modelů CourtyardKit. Další soubory z Fab kvůli nim stahovat nemusíš.
 3. Otevři `WimbyWombo.uproject`. Editor standardně otevírá herní mapu `Lvl_TopDown`. Pro hru od hlavní nabídky otevři v Content Browseru `OurContent/Characters/UI/MainMenu/Lvl_MainMenu` a stiskni **Play**.
 4. Vyber **Start Run → Tier 0 → Enter Dungeon**. V nabídce **Upgrades** lze za získané zlato nakupovat trvalá vylepšení.
 
